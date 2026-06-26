@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rishabh Caterers | Premium Pure Vegetarian Wedding & Event Catering in Delhi NCR</title>
+<meta name="description" content="Rishabh Caterers — 100% Pure Veg premium catering for weddings, corporate events & celebrations in Delhi, NCR, Gurugram & Noida. Fully customizable menus. Call 9711501663.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* === CSS VARIABLES === */
+:root {
+  --cream: #FDF8F0;
+  --cream-dark: #F5EDE0;
+  --maroon: #6B1D2A;
+  --maroon-light: #8B2E3D;
+  --gold: #C9A84C;
+  --gold-light: #D4B96A;
+  --deep-green: #1A3C2A;
+  --charcoal: #2C2C2C;
+  --text: #3A3A3A;
+  --text-light: #6B6B6B;
+  --white: #FFFFFF;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Montserrat', 'Segoe UI', sans-serif;
+  --font-accent: 'Cormorant Garamond', Georgia, serif;
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.06);
+  --shadow-md: 0 4px 20px rgba(0,0,0,0.08);
+  --shadow-lg: 0 8px 40px rgba(0,0,0,0.12);
+  --radius: 8px;
+  --transition: all 0.3s ease;
+}
+
+/* === RESET & BASE === */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body { font-family: var(--font-body); color: var(--text); background: var(--cream); line-height: 1.7; overflow-x: hidden; }
+img { max-width: 100%; height: auto; display: block; }
+a { text-decoration: none; color: inherit; transition: var(--transition); }
+ul { list-style: none; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+section { padding: 80px 0; }
+
+/* === NAVIGATION === */
+.navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(253,248,240,0.95); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(201,168,76,0.15); transition: var(--transition); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.logo { display: flex; flex-direction: column; }
+.logo-text { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; color: var(--maroon); letter-spacing: 0.5px; }
+.logo-sub { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 2px; color: var(--gold); font-weight: 500; }
+.nav-links { display: flex; align-items: center; gap: 32px; }
+.nav-link { font-size: 0.85rem; font-weight: 500; text-transform: uppercase; letter-spacing: 1.5px; color: var(--text); position: relative; }
+.nav-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: var(--gold); transition: var(--transition); }
+.nav-link:hover::after, .nav-link.active::after { width: 100%; }
+.nav-link:hover, .nav-link.active { color: var(--maroon); }
+.nav-cta { background: var(--maroon); color: var(--white); padding: 10px 24px; border-radius: 4px; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; }
+.nav-cta:hover { background: var(--gold); color: var(--charcoal); }
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 8px; }
+.hamburger span { width: 24px; height: 2px; background: var(--maroon); transition: var(--transition); }
+
+/* === HERO === */
+.hero { position: relative; min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; background: linear-gradient(135deg, var(--maroon) 0%, #4A1520 40%, var(--deep-green) 100%); overflow: hidden; }
+.hero::before { content: ''; position: absolute; inset: 0; background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C9A84C' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); opacity: 0.5; }
+.hero-content { position: relative; z-index: 2; padding: 0 24px; max-width: 800px; }
+.hero-badge { display: inline-block; padding: 8px 24px; border: 1px solid var(--gold); color: var(--gold); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 3px; font-weight: 500; margin-bottom: 24px; border-radius: 2px; }
+.hero h1 { font-family: var(--font-display); font-size: clamp(2.5rem, 6vw, 4.5rem); color: var(--white); font-weight: 700; line-height: 1.15; margin-bottom: 16px; }
+.hero h1 em { color: var(--gold); font-style: italic; }
+.hero-tagline { font-family: var(--font-accent); font-size: clamp(1.1rem, 2.5vw, 1.5rem); color: rgba(255,255,255,0.8); font-weight: 300; margin-bottom: 12px; letter-spacing: 1px; }
+.hero-sub { font-size: 0.95rem; color: rgba(255,255,255,0.65); max-width: 560px; margin: 0 auto 40px; line-height: 1.8; }
+.hero-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.btn-primary { background: var(--gold); color: var(--charcoal); padding: 14px 36px; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; border: none; border-radius: 4px; cursor: pointer; transition: var(--transition); display: inline-flex; align-items: center; gap: 8px; }
+.btn-primary:hover { background: var(--white); transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+.btn-outline { border: 1px solid rgba(255,255,255,0.4); color: var(--white); padding: 14px 36px; font-size: 0.85rem; font-weight: 500; text-transform: uppercase; letter-spacing: 2px; border-radius: 4px; transition: var(--transition); display: inline-flex; align-items: center; gap: 8px; background: transparent; cursor: pointer; }
+.btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+.hero-scroll { position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%); color: var(--gold); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 3px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.hero-scroll::after { content: ''; width: 1px; height: 40px; background: var(--gold); animation: scrollLine 2s infinite; }
+@keyframes scrollLine { 0%,100% { opacity: 0.3; } 50% { opacity: 1; } }
+
+/* === SECTION HEADERS === */
+.section-header { text-align: center; margin-bottom: 56px; }
+.section-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 3px; color: var(--gold); font-weight: 600; margin-bottom: 12px; display: block; }
+.section-title { font-family: var(--font-display); font-size: clamp(1.8rem, 4vw, 2.8rem); color: var(--maroon); font-weight: 700; margin-bottom: 16px; line-height: 1.2; }
+.section-divider { width: 60px; height: 2px; background: var(--gold); margin: 0 auto 16px; }
+.section-desc { font-size: 0.95rem; color: var(--text-light); max-width: 600px; margin: 0 auto; line-height: 1.8; }
+
+/* === INTRO / ABOUT STRIP === */
+.intro-section { background: var(--white); }
+.intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.intro-img { position: relative; border-radius: var(--radius); overflow: hidden; aspect-ratio: 4/3; background: linear-gradient(135deg, var(--cream-dark), var(--cream)); display: flex; align-items: center; justify-content: center; }
+.intro-img-placeholder { font-size: 4rem; opacity: 0.3; }
+.intro-text h2 { font-family: var(--font-display); font-size: 2rem; color: var(--maroon); margin-bottom: 20px; line-height: 1.3; }
+.intro-text p { color: var(--text-light); margin-bottom: 16px; line-height: 1.8; font-size: 0.95rem; }
+.intro-stats { display: flex; gap: 32px; margin-top: 32px; }
+.stat { text-align: center; }
+.stat-num { font-family: var(--font-display); font-size: 2.2rem; color: var(--gold); font-weight: 700; display: block; }
+.stat-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--text-light); }
+
+/* === SERVICES === */
+.services-section { background: var(--cream); }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; }
+.service-card { background: var(--white); border-radius: var(--radius); padding: 40px 32px; text-align: center; border: 1px solid rgba(201,168,76,0.12); transition: var(--transition); position: relative; overflow: hidden; }
+.service-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--maroon), var(--gold)); transform: scaleX(0); transition: var(--transition); }
+.service-card:hover::before { transform: scaleX(1); }
+.service-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+.service-icon { font-size: 2.5rem; margin-bottom: 20px; display: block; }
+.service-card h3 { font-family: var(--font-display); font-size: 1.25rem; color: var(--maroon); margin-bottom: 12px; }
+.service-card p { font-size: 0.9rem; color: var(--text-light); line-height: 1.7; }
+
+/* === EVENT CATEGORIES === */
+.events-section { background: var(--maroon); color: var(--white); }
+.events-section .section-label { color: var(--gold-light); }
+.events-section .section-title { color: var(--white); }
+.events-section .section-desc { color: rgba(255,255,255,0.7); }
+.events-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+.event-card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius); padding: 32px 24px; text-align: center; transition: var(--transition); }
+.event-card:hover { background: rgba(255,255,255,0.12); transform: translateY(-3px); }
+.event-card .event-icon { font-size: 2rem; margin-bottom: 16px; display: block; }
+.event-card h4 { font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 8px; color: var(--gold-light); }
+.event-card p { font-size: 0.8rem; color: rgba(255,255,255,0.6); line-height: 1.6; }
+
+/* === WHY CHOOSE === */
+.why-section { background: var(--white); }
+.why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 32px; }
+.why-item { display: flex; gap: 16px; align-items: flex-start; }
+.why-icon { width: 48px; height: 48px; background: var(--cream); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.3rem; flex-shrink: 0; }
+.why-item h4 { font-family: var(--font-display); font-size: 1.05rem; color: var(--maroon); margin-bottom: 6px; }
+.why-item p { font-size: 0.85rem; color: var(--text-light); line-height: 1.7; }
+
+/* === MENU PREVIEW === */
+.menu-section { background: var(--cream); }
+.menu-categories { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.menu-cat { background: var(--white); border-radius: var(--radius); padding: 32px; border: 1px solid rgba(201,168,76,0.1); }
+.menu-cat h3 { font-family: var(--font-display); font-size: 1.2rem; color: var(--maroon); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--cream-dark); display: flex; align-items: center; gap: 10px; }
+.menu-cat ul { display: flex; flex-wrap: wrap; gap: 8px; }
+.menu-cat li { background: var(--cream); padding: 4px 12px; border-radius: 20px; font-size: 0.78rem; color: var(--text); }
+.menu-cta { text-align: center; margin-top: 48px; }
+
+/* === CTA BANNER === */
+.cta-banner { background: linear-gradient(135deg, var(--deep-green), var(--maroon)); padding: 80px 0; text-align: center; color: var(--white); }
+.cta-banner h2 { font-family: var(--font-display); font-size: clamp(1.8rem, 4vw, 2.5rem); margin-bottom: 16px; }
+.cta-banner p { font-size: 1rem; color: rgba(255,255,255,0.75); margin-bottom: 32px; max-width: 500px; margin-left: auto; margin-right: auto; }
+.cta-banner .hero-btns { margin-bottom: 0; }
+
+/* === GALLERY === */
+.gallery-section { background: var(--white); }
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+.gallery-item { aspect-ratio: 1; border-radius: var(--radius); overflow: hidden; background: linear-gradient(135deg, var(--cream-dark), var(--cream)); display: flex; align-items: center; justify-content: center; position: relative; cursor: pointer; transition: var(--transition); }
+.gallery-item:hover { transform: scale(1.02); box-shadow: var(--shadow-md); }
+.gallery-placeholder { font-size: 2.5rem; opacity: 0.25; }
+.gallery-label { position: absolute; bottom: 12px; left: 12px; background: rgba(107,29,42,0.85); color: var(--white); padding: 4px 12px; border-radius: 4px; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1px; }
+
+/* === ABOUT PAGE === */
+.about-hero { background: linear-gradient(135deg, var(--deep-green), var(--maroon)); padding: 140px 0 80px; text-align: center; color: var(--white); }
+.about-hero h1 { font-family: var(--font-display); font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 16px; }
+.about-hero p { color: rgba(255,255,255,0.7); max-width: 600px; margin: 0 auto; font-size: 1rem; }
+.about-content { background: var(--white); }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+.about-text h2 { font-family: var(--font-display); font-size: 2rem; color: var(--maroon); margin-bottom: 20px; }
+.about-text p { color: var(--text-light); line-height: 1.8; margin-bottom: 16px; font-size: 0.95rem; }
+.values-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 32px; }
+.value-item { padding: 20px; background: var(--cream); border-radius: var(--radius); }
+.value-item h4 { font-family: var(--font-display); color: var(--maroon); margin-bottom: 6px; font-size: 1rem; }
+.value-item p { font-size: 0.82rem; color: var(--text-light); line-height: 1.6; }
+.process-section { background: var(--cream); }
+.process-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px; text-align: center; }
+.process-step { position: relative; }
+.step-num { width: 48px; height: 48px; border-radius: 50%; background: var(--maroon); color: var(--gold); display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; margin: 0 auto 16px; }
+.process-step h4 { font-family: var(--font-display); color: var(--maroon); margin-bottom: 8px; }
+.process-step p { font-size: 0.82rem; color: var(--text-light); line-height: 1.6; }
+
+/* === SERVICES PAGE === */
+.services-hero { background: linear-gradient(135deg, var(--maroon), var(--deep-green)); padding: 140px 0 80px; text-align: center; color: var(--white); }
+.services-hero h1 { font-family: var(--font-display); font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 16px; }
+.services-hero p { color: rgba(255,255,255,0.7); max-width: 600px; margin: 0 auto; }
+.full-menu-section { background: var(--cream); }
+.full-menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; }
+.full-menu-cat { background: var(--white); border-radius: var(--radius); padding: 28px; border-left: 3px solid var(--gold); }
+.full-menu-cat h3 { font-family: var(--font-display); font-size: 1.15rem; color: var(--maroon); margin-bottom: 14px; }
+.full-menu-cat ul { columns: 2; column-gap: 16px; }
+.full-menu-cat li { font-size: 0.82rem; color: var(--text); padding: 3px 0; break-inside: avoid; }
+.full-menu-cat li::before { content: '\25C7 '; color: var(--gold); font-size: 0.6rem; }
+
+/* === CONTACT PAGE === */
+.contact-hero { background: linear-gradient(135deg, var(--deep-green), var(--maroon)); padding: 140px 0 80px; text-align: center; color: var(--white); }
+.contact-hero h1 { font-family: var(--font-display); font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 16px; }
+.contact-hero p { color: rgba(255,255,255,0.7); max-width: 600px; margin: 0 auto; }
+.contact-section { background: var(--white); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+.contact-info h3 { font-family: var(--font-display); font-size: 1.5rem; color: var(--maroon); margin-bottom: 24px; }
+.contact-item { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 24px; }
+.contact-item-icon { width: 44px; height: 44px; background: var(--cream); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; }
+.contact-item h4 { font-size: 0.85rem; font-weight: 600; color: var(--maroon); margin-bottom: 4px; text-transform: uppercase; letter-spacing: 1px; }
+.contact-item p, .contact-item a { font-size: 0.9rem; color: var(--text-light); }
+.contact-item a:hover { color: var(--maroon); }
+.social-links { display: flex; gap: 12px; margin-top: 24px; }
+.social-link { width: 44px; height: 44px; border-radius: 50%; background: var(--cream); display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 600; color: var(--maroon); transition: var(--transition); text-transform: uppercase; }
+.social-link:hover { background: var(--maroon); color: var(--white); }
+.contact-form-wrap { background: var(--cream); padding: 40px; border-radius: var(--radius); }
+.contact-form-wrap h3 { font-family: var(--font-display); font-size: 1.5rem; color: var(--maroon); margin-bottom: 24px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.form-group { margin-bottom: 16px; }
+.form-group label { display: block; font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: var(--text); margin-bottom: 6px; }
+.form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px 16px; border: 1px solid var(--cream-dark); border-radius: 4px; font-family: var(--font-body); font-size: 0.9rem; background: var(--white); color: var(--text); transition: var(--transition); }
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201,168,76,0.1); }
+.form-group textarea { resize: vertical; min-height: 100px; }
+.form-submit { width: 100%; padding: 14px; background: var(--maroon); color: var(--white); border: none; border-radius: 4px; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; cursor: pointer; transition: var(--transition); }
+.form-submit:hover { background: var(--gold); color: var(--charcoal); }
+.map-section { background: var(--cream); padding: 0; }
+.map-placeholder { width: 100%; height: 300px; background: var(--cream-dark); display: flex; align-items: center; justify-content: center; color: var(--text-light); font-size: 0.9rem; }
+
+/* === FOOTER === */
+.footer { background: var(--charcoal); color: rgba(255,255,255,0.7); padding: 60px 0 100px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; }
+.footer h4 { font-family: var(--font-display); font-size: 1.1rem; color: var(--white); margin-bottom: 16px; }
+.footer p { font-size: 0.85rem; line-height: 1.7; }
+.footer-links li { margin-bottom: 8px; }
+.footer-links a { font-size: 0.85rem; color: rgba(255,255,255,0.6); }
+.footer-links a:hover { color: var(--gold); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; padding-top: 20px; text-align: center; font-size: 0.8rem; }
+
+/* === MOBILE BAR === */
+.mobile-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 999; background: var(--white); border-top: 1px solid var(--cream-dark); padding: 8px 12px; box-shadow: 0 -4px 20px rgba(0,0,0,0.1); }
+.mobile-bar-inner { display: flex; gap: 8px; }
+.mobile-bar-btn { flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px; padding: 12px 8px; border-radius: 6px; font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+.mobile-bar-btn.call { background: var(--maroon); color: var(--white); }
+.mobile-bar-btn.whatsapp { background: #25D366; color: var(--white); }
+.mobile-bar-btn.quote { background: var(--gold); color: var(--charcoal); }
+
+/* === PAGE TRANSITIONS === */
+.page { animation: fadeIn 0.4s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+/* === RESPONSIVE === */
+@media (max-width: 1024px) {
+  .intro-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  section { padding: 60px 0; }
+  .hamburger { display: flex; }
+  .nav-links { position: fixed; top: 72px; left: 0; right: 0; bottom: 0; background: var(--cream); flex-direction: column; justify-content: flex-start; padding-top: 40px; gap: 24px; transform: translateX(100%); transition: var(--transition); }
+  .nav-links.open { transform: translateX(0); }
+  .nav-cta { display: none; }
+  .mobile-bar { display: block; }
+  .footer { padding-bottom: 120px; }
+  .hero { min-height: 90vh; }
+  .hero h1 { font-size: 2.2rem; }
+  .form-row { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .intro-stats { justify-content: center; }
+  .values-grid { grid-template-columns: 1fr; }
+  .full-menu-cat ul { columns: 1; }
+  .events-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 480px) {
+  .container { padding: 0 16px; }
+  .hero h1 { font-size: 1.8rem; }
+  .hero-btns { flex-direction: column; align-items: center; }
+  .events-grid { grid-template-columns: 1fr; }
+  .services-grid { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#" class="logo" onclick="showPage('home')">
+      <span class="logo-text">Rishabh Caterers</span>
+      <span class="logo-sub">Pure Veg &bull; Premium</span>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#" onclick="showPage('home')" class="nav-link active" data-page="home">Home</a></li>
+      <li><a href="#" onclick="showPage('services')" class="nav-link" data-page="services">Services & Menu</a></li>
+      <li><a href="#" onclick="showPage('about')" class="nav-link" data-page="about">About & Gallery</a></li>
+      <li><a href="#" onclick="showPage('contact')" class="nav-link" data-page="contact">Get Quote</a></li>
+      <li><a href="tel:9711501663" class="nav-cta">Call Now</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- PAGE: HOME -->
+<div class="page" id="page-home">
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <span class="hero-badge">100% Pure Vegetarian</span>
+    <h1>Exquisite <em>Vegetarian</em> Catering for Every Celebration</h1>
+    <p class="hero-tagline">Professional &middot; Punctual &middot; Premium</p>
+    <p class="hero-sub">Delhi's trusted pure veg caterers for weddings, corporate events & grand celebrations. Fully customizable menus crafted with authentic flavours and impeccable presentation.</p>
+    <div class="hero-btns">
+      <a href="#" onclick="showPage('contact')" class="btn-primary">Get a Free Quote</a>
+      <a href="https://wa.me/919711501663?text=Hi%20Rishabh%20Caterers%2C%20I%20would%20like%20to%20enquire%20about%20catering%20services." class="btn-outline">WhatsApp Us</a>
+    </div>
+  </div>
+  <div class="hero-scroll">Scroll</div>
+</section>
+
+<!-- Introduction -->
+<section class="intro-section">
+  <div class="container">
+    <div class="intro-grid">
+      <div class="intro-img">
+        <span class="intro-img-placeholder">&#127858;</span>
+      </div>
+      <div class="intro-text">
+        <span class="section-label">Welcome to Rishabh Caterers</span>
+        <h2>Your Partner in 100% Pure Vegetarian Catering Excellence</h2>
+        <p>At Rishabh Caterers, we believe that exceptional food is the cornerstone of every successful event. Operating across Delhi and the wider NCR region, we specialize in delivering premium, 100% pure vegetarian culinary experiences.</p>
+        <p>Anchored by our state-of-the-art base kitchen, we also successfully operate 4 distinct outlets of Apni Rasoi across North and East Delhi, giving us the scale and expertise to handle high-volume demands with precision.</p>
+        <div class="intro-stats">
+          <div class="stat"><span class="stat-num">4</span><span class="stat-label">Kitchen Outlets</span></div>
+          <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Pure Veg</span></div>
+          <div class="stat"><span class="stat-num">100+</span><span class="stat-label">Menu Items</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">What We Offer</span>
+      <h2 class="section-title">Our Catering Services</h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">From intimate gatherings to grand celebrations, we deliver pure vegetarian excellence tailored to your event.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <span class="service-icon">&#128141;</span>
+        <h3>Wedding Catering</h3>
+        <p>Make your special day unforgettable with our premium wedding menus, live counters, and dedicated on-site service staff.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">&#127970;</span>
+        <h3>Corporate Catering</h3>
+        <p>Keep your workforce energized with wholesome, hygienic packed meals. Perfect for daily office lunches, factory operations, or corporate seminars.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">&#127881;</span>
+        <h3>Outdoor & Indoor Catering</h3>
+        <p>From intimate gatherings to grand outdoor events, our team ensures a seamless dining experience from setup to service.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">&#127860;</span>
+        <h3>Packed Thalis</h3>
+        <p>Premium thalis and packed meals featuring comforting, home-style preparations including authentic Dal, fresh Sabji, hot Roti, Rice, Raita, and Salad.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">&#127857;</span>
+        <h3>Snack Boxes</h3>
+        <p>Curated snack boxes and custom goodies for townhalls, Fun Fridays, festive celebrations, and corporate milestones.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">&#127869;</span>
+        <h3>Combo Meals</h3>
+        <p>Thoughtfully curated combo meal packages designed for events, parties, and bulk orders with variety and taste.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Event Categories -->
+<section class="events-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Events We Cater</span>
+      <h2 class="section-title">Every Occasion, Perfected</h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">No event is too big or too small. We bring pure veg excellence to every gathering.</p>
+    </div>
+    <div class="events-grid">
+      <div class="event-card">
+        <span class="event-icon">&#128141;</span>
+        <h4>Weddings & Receptions</h4>
+        <p>Grand wedding catering with live counters and premium setups</p>
+      </div>
+      <div class="event-card">
+        <span class="event-icon">&#127970;</span>
+        <h4>Corporate Events</h4>
+        <p>Daily meals, seminars, townhalls, and office catering</p>
+      </div>
+      <div class="event-card">
+        <span class="event-icon">&#127882;</span>
+        <h4>Birthdays & Parties</h4>
+        <p>Customized menus for birthday celebrations and private parties</p>
+      </div>
+      <div class="event-card">
+        <span class="event-icon">&#127879;</span>
+        <h4>Religious Events</h4>
+        <p>Pure satvik catering for poojas, festivals, and religious functions</p>
+      </div>
+      <div class="event-card">
+        <span class="event-icon">&#127891;</span>
+        <h4>College Fests</h4>
+        <p>High-volume food service for college fests and social events</p>
+      </div>
+      <div class="event-card">
+        <span class="event-icon">&#127963;</span>
+        <h4>Political Events</h4>
+        <p>Large-scale catering for rallies, meetings, and political gatherings</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Menu Preview -->
+<section class="menu-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Our Cuisine</span>
+      <h2 class="section-title">Menu Highlights</h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">Over 100 dishes across 11 categories. Every menu is 100% customizable to your taste and event theme.</p>
+    </div>
+    <div class="menu-categories">
+      <div class="menu-cat">
+        <h3>&#127793; Dry Veg</h3>
+        <ul><li>Bhindi Do Pyaza</li><li>Shahi Paneer</li><li>Navratan Korma</li><li>Jeera Aloo</li><li>Paneer Bhurji</li><li>Aloo Methi</li><li>+ more</li></ul>
+      </div>
+      <div class="menu-cat">
+        <h3>&#127858; Gravy & Curries</h3>
+        <ul><li>Malai Kofta</li><li>Dum Aloo</li><li>Kadhai Paneer</li><li>Mutter Mushroom</li><li>Palak Paneer</li><li>Chatpata Ghiya</li><li>+ more</li></ul>
+      </div>
+      <div class="menu-cat">
+        <h3>&#127834; South Indian</h3>
+        <ul><li>Idly / Wada</li><li>Uttapam</li><li>Sambhar</li><li>Coconut Chutney</li><li>Lemon Rice</li></ul>
+      </div>
+      <div class="menu-cat">
+        <h3>&#127836; Chinese</h3>
+        <ul><li>Manchurian</li><li>Fried Rice</li><li>Chilli Garlic Noodles</li><li>Momos</li><li>American Corn</li></ul>
+      </div>
+      <div class="menu-cat">
+        <h3>&#127854; Sweets & Desserts</h3>
+        <ul><li>Gulab Jamun</li><li>Rassogulla</li><li>Khoya Burfi</li><li>Malpooa</li><li>Milk Cake</li><li>Boondi Ladoo</li><li>+ more</li></ul>
+      </div>
+      <div class="menu-cat">
+        <h3>&#127839; Snacks & Chat</h3>
+        <ul><li>Plain Samosa</li><li>Dhokla</li><li>Bhel Puri</li><li>Gol Gappe</li><li>Pasta</li><li>Momos</li><li>+ more</li></ul>
+      </div>
+    </div>
+    <div class="menu-cta">
+      <a href="#" onclick="showPage('services')" class="btn-primary">View Full Menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="why-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">The Rishabh Promise</span>
+      <h2 class="section-title">Why Choose Us</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="why-grid">
+      <div class="why-item">
+        <div class="why-icon">&#127793;</div>
+        <div><h4>100% Pure Vegetarian</h4><p>Exclusively pure veg kitchen with no compromise on quality or taste.</p></div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">&#128203;</div>
+        <div><h4>Fully Customizable Menus</h4><p>Every menu is tailored to your specific guest list, theme, and preferences.</p></div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">&#128337;</div>
+        <div><h4>On-Time Delivery</h4><p>Guaranteed punctual delivery. 24-hour delivery available for round-the-clock service.</p></div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">&#127969;</div>
+        <div><h4>State-of-the-Art Kitchen</h4><p>Modern base kitchen built to rigorous hygiene standards with strict quality control.</p></div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">&#127860;</div>
+        <div><h4>Live Counters & On-Site Staff</h4><p>Premium chafing dish setups, live counters, and dedicated service staff for events.</p></div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon">&#128200;</div>
+        <div><h4>Scale & Expertise</h4><p>4 outlets of Apni Rasoi across Delhi give us the capacity for high-volume demands.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Banner -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>Planning Your Next Event?</h2>
+    <p>Let us craft a customized pure vegetarian menu that will make your celebration truly memorable.</p>
+    <div class="hero-btns">
+      <a href="#" onclick="showPage('contact')" class="btn-primary">Get a Free Quote</a>
+      <a href="https://wa.me/919711501663?text=Hi%20Rishabh%20Caterers%2C%20I%20would%20like%20to%20enquire%20about%20catering%20services." class="btn-outline">WhatsApp Us</a>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<!-- PAGE: SERVICES -->
+<div class="page" id="page-services" style="display:none">
+
+<!-- Services Hero -->
+<section class="services-hero">
+  <div class="container">
+    <span class="hero-badge">Our Services & Menu</span>
+    <h1>Catering Services & Cuisine</h1>
+    <p>Explore our comprehensive range of pure vegetarian catering services and 100+ customizable menu items across 11 cuisine categories.</p>
+  </div>
+</section>
+
+<!-- Event-wise Catering -->
+<section class="services-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Event Catering</span>
+      <h2 class="section-title">Catering for Every Occasion</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <span class="service-icon">&#128141;</span>
+        <h3>Wedding Catering</h3>
+        <p>Grand wedding catering with live counters, premium chafing dish setups, and dedicated on-site service staff. Customizable menus tailored to your wedding theme and guest list.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">&#127970;</span>
+        <h3>Corporate Catering</h3>
+        <p>Daily corporate meals, packed lunches, executive veg thali stacks, and seminar catering. Guaranteed on-time delivery with 24-hour delivery available. Orders must be placed 24 hours in advance.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">&#127881;</span>
+        <h3>Indoor & Outdoor Catering</h3>
+        <p>Whether hosting an intimate indoor gathering or a grand outdoor formal event, our team ensures a seamless dining experience from setup to service with live counters and beverage stations.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">&#127891;</span>
+        <h3>College Fests & Social Events</h3>
+        <p>High-volume food service for college festivals, social gatherings, and community events. Scalable menus that maintain quality regardless of guest count.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">&#127879;</span>
+        <h3>Religious & Political Events</h3>
+        <p>Pure satvik vegetarian catering for religious functions, poojas, and large-scale political events. Experience in handling high-volume demands with precision.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">&#127882;</span>
+        <h3>Snacks, Townhalls & Celebrations</h3>
+        <p>Freshly prepared traditional favorites, Fun Friday packages, festive snack boxes for Diwali, Holi, and corporate milestones. Customizable gifting and snack boxes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Packed Meals -->
+<section class="why-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Packed Meals & Boxes</span>
+      <h2 class="section-title">Thalis, Combos & Snack Boxes</h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">Premium packed meals for corporate offices, events, and bulk orders.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <span class="service-icon">&#127860;</span>
+        <h3>Packed Thalis</h3>
+        <p>Premium thalis featuring comforting home-style preparations: authentic Dal, fresh Sabji, hot Roti, Rice, cooling Raita, and crisp Salad. Perfect for daily corporate meals.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">&#127869;</span>
+        <h3>Combo Meals</h3>
+        <p>Thoughtfully curated combo packages with variety and balance. Ideal for parties, events, and bulk orders where guests appreciate choice and quality.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">&#127857;</span>
+        <h3>Snack Boxes</h3>
+        <p>Curated snack boxes featuring traditional favorites like soft Dhokla, crispy Samosas, warm Kachoris, and more. Perfect for townhalls, Fun Fridays, and festive gifting.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Full Menu -->
+<section class="full-menu-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Complete Menu</span>
+      <h2 class="section-title">Our Full Cuisine Menu</h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">100+ dishes across 11 categories. All menus are fully customizable to suit your event.</p>
+    </div>
+    <div class="full-menu-grid">
+      <div class="full-menu-cat">
+        <h3>&#127793; Dry Vegetables</h3>
+        <ul><li>Bhindi Do Pyaza</li><li>Adraki Gobhi Masala</li><li>Jeera Aloo</li><li>Aloo Gobhi</li><li>Aloo Methi</li><li>Navratan Korma</li><li>Mix Vegetable</li><li>Beans Aloo</li><li>Aloo Casicum</li><li>Paneer Bhurji</li></ul>
+      </div>
+      <div class="full-menu-cat">
+        <h3>&#127858; Gravy Vegetables</h3>
+        <ul><li>Aloo Mutter</li><li>Malai Kofta</li><li>Shahi Paneer</li><li>Mutter Paneer</li><li>Palak Paneer</li><li>Dum Aloo</li><li>Kadhai Paneer</li><li>Mutter Mushroom</li><li>Chatpata Ghiya</li></ul>
+      </div>
+      <div class="full-menu-cat">
+        <h3>&#127834; Dal</h3>
+        <ul><li>Arhar Dal</li><li>Peeli Dal Tarka</li><li>Dal Makhani</li><li>Urad Channa Daal</li><li>Rajma Masala</li><li>Pindi Choley</li><li>Kadhi Pakora</li></ul>
+      </div>
+      <div class="full-menu-cat">
+        <h3>&#127834; Rice</h3>
+        <ul><li>Plain Rice</li><li>Jeera Rice</li><li>Green Peas Rice</li><li>Veg. Pulao</li><li>Lemon Rice</li><li>Steamed Rice</li><li>Veg Biryani</li></ul>
+      </div>
+      <div class="full-menu-cat">
+        <h3>&#127854; Sweets</h3>
+        <ul><li>Gulab Jamun</li><li>Rassogulla</li><li>Khoya Burfi</li><li>Besan Burfi</li><li>Sewaiyan</li><li>Suji Halwa</li><li>Milk Cake</li><li>Boondi Ladoo</li><li>Malpooa</li><li>Custard</li><li>Payasam</li><li>Chena Payas</li></ul>
+      </div>
+      <div class="full-menu-cat">
+        <h3>&#129367; Raita</h3>
+        <ul><li>Plain Raita</li><li>Cucumber Raita</li><li>Onion Raita</li><li>Zeera Raita</li><li>Boondi Raita</li><li>Mix Raita</li><li>Dahi Bhalla</li><li>Dahi Pakori</li></ul>
+      </div>
+      <div class="full-menu-cat">
+        <h3>&#127839; Snacks</h3>
+        <ul><li>Bread Pakoda</li><li>Bread Paneer Pakora</li><li>Pastry</li><li>Muffins</li><li>Bread Cutlet</li><li>Plain Samosa</li><li>Dry Fruit Samosa</li><li>Pasta</li><li>Dhokla</li><li>Petties</li><li>Sandwich</li><li>Dal Kachori</li><li>Plain Kachori</li><li>Poha</li><li>Sprouts</li><li>Dahi Kebab Roll</li><li>Veg Hot Dogs</li><li>Bhel Puri</li><li>Kachori Subji</li></ul>
+      </div>
+      <div class="full-menu-cat">
+        <h3>&#127844; Snacks (Special)</h3>
+        <ul><li>Paneer Kulcha</li><li>Spring Roll</li><li>Mutar Kulcha</li><li>Mix Pakoras</li><li>Cutlet</li><li>Gol Gappe</li><li>Kathi Roll</li><li>Pasta Salad</li><li>American Corn</li><li>Grilled Sandwich</li><li>Chana Chat</li><li>Papdi Chat</li><li>Macroni Salad</li><li>Club Sandwich</li><li>Veg Burger</li><li>Pao Bhaji</li><li>Aloo/Paneer Puff</li><li>Samosa Choley</li></ul>
+      </div>
+      <div class="full-menu-cat">
+        <h3>&#127834; South Indian</h3>
+        <ul><li>Idly / Wada</li><li>Uttapam</li><li>Sambhar</li><li>Coconut Chutney</li><li>Lemon Rice</li></ul>
+      </div>
+      <div class="full-menu-cat">
+        <h3>&#127836; Chinese</h3>
+        <ul><li>Manchurian</li><li>Fried Rice</li><li>Chilli Garlic Noodles</li><li>Momos</li><li>American Corn</li></ul>
+      </div>
+      <div class="full-menu-cat">
+        <h3>&#129388; Salads</h3>
+        <ul><li>Green Salad</li><li>Sprouts Salad</li><li>Khimchi Salad</li><li>Corn Chat Salad</li><li>Sirka Pyaz Salad</li></ul>
+      </div>
+    </div>
+    <div class="menu-cta">
+      <p style="color:var(--text-light);margin-bottom:20px;font-size:0.95rem;">Want a customized menu for your event? Let us know your preferences.</p>
+      <a href="#" onclick="showPage('contact')" class="btn-primary">Enquire for Customized Menu</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>Can't Decide? Let Us Help</h2>
+    <p>Our team will help you craft the perfect menu for your event, guest count, and budget.</p>
+    <div class="hero-btns">
+      <a href="#" onclick="showPage('contact')" class="btn-primary">Get a Free Quote</a>
+      <a href="tel:9711501663" class="btn-outline">Call 9711501663</a>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<!-- PAGE: ABOUT -->
+<div class="page" id="page-about" style="display:none">
+
+<!-- About Hero -->
+<section class="about-hero">
+  <div class="container">
+    <span class="hero-badge">About Us</span>
+    <h1>The Story Behind Rishabh Caterers</h1>
+    <p>Premium pure vegetarian catering across Delhi & NCR, rooted in quality, hygiene, and authentic taste.</p>
+  </div>
+</section>
+
+<!-- About Content -->
+<section class="about-content">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text">
+        <span class="section-label">Who We Are</span>
+        <h2>Delivering Culinary Excellence Since Day One</h2>
+        <p>At Rishabh Caterers, we believe that exceptional food is the cornerstone of every successful event. Operating across Delhi and the wider NCR region, we specialize in delivering premium, 100% pure vegetarian culinary experiences.</p>
+        <p>Anchored by our state-of-the-art base kitchen, we also successfully operate 4 distinct outlets of Apni Rasoi across North and East Delhi, giving us the scale and expertise to handle high-volume demands with precision.</p>
+        <p>Our promise: 100% customizable menus, impeccable presentation, and a commitment to hygiene and authentic taste.</p>
+      </div>
+      <div class="intro-img">
+        <span class="intro-img-placeholder">&#127859;</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Values -->
+<section class="why-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Our Values</span>
+      <h2 class="section-title">What Drives Us</h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="values-grid">
+      <div class="value-item">
+        <h4>&#127793; Pure Vegetarian Commitment</h4>
+        <p>100% pure veg kitchen. No compromises on quality, ingredients, or taste.</p>
+      </div>
+      <div class="value-item">
+        <h4>&#128300; Hygiene & Quality</h4>
+        <p>State-of-the-art base kitchen built to rigorous hygiene standards with strict quality control.</p>
+      </div>
+      <div class="value-item">
+        <h4>&#128203; Customization</h4>
+        <p>Every menu is 100% customizable, tailored to your specific guest list and event theme.</p>
+      </div>
+      <div class="value-item">
+        <h4>&#128337; Punctuality</h4>
+        <p>Guaranteed on-time delivery. 24-hour delivery available for round-the-clock service.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Inside the Kitchen -->
+<section class="process-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Inside Our Base Kitchen</span>
+      <h2 class="section-title">Quality Begins in the Kitchen</h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">We take immense pride in our pure vegetarian base kitchen. Built to rigorous hygiene standards, our facility utilizes modern equipment and strict quality control measures to ensure that every meal leaving our premises is safe, fresh, and delicious.</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-num">1</div>
+        <h4>Fresh Ingredients</h4>
+        <p>Locally sourced, premium quality vegetables and ingredients procured daily.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">2</div>
+        <h4>Hygienic Preparation</h4>
+        <p>Modern equipment, trained staff, and strict quality control at every stage.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">3</div>
+        <h4>Custom Menus</h4>
+        <p>100% customizable menus tailored to your event, theme, and guest preferences.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">4</div>
+        <h4>Timely Delivery</h4>
+        <p>Guaranteed on-time delivery with professional setup and service staff.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="gallery-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Gallery</span>
+      <h2 class="section-title">A Glimpse of Our Work</h2>
+      <div class="section-divider"></div>
+      <p class="section-desc">Food presentation, event setups, and kitchen glimpses from Rishabh Caterers.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item"><span class="gallery-placeholder">&#127858;</span><span class="gallery-label">Food Setup</span></div>
+      <div class="gallery-item"><span class="gallery-placeholder">&#127860;</span><span class="gallery-label">Packed Thali</span></div>
+      <div class="gallery-item"><span class="gallery-placeholder">&#127854;</span><span class="gallery-label">Sweets Counter</span></div>
+      <div class="gallery-item"><span class="gallery-placeholder">&#127881;</span><span class="gallery-label">Event Setup</span></div>
+      <div class="gallery-item"><span class="gallery-placeholder">&#127839;</span><span class="gallery-label">Snack Counter</span></div>
+      <div class="gallery-item"><span class="gallery-placeholder">&#127834;</span><span class="gallery-label">Live Counter</span></div>
+      <div class="gallery-item"><span class="gallery-placeholder">&#129367;</span><span class="gallery-label">South Indian</span></div>
+      <div class="gallery-item"><span class="gallery-placeholder">&#127836;</span><span class="gallery-label">Chinese Section</span></div>
+    </div>
+    <p style="text-align:center;margin-top:24px;font-size:0.82rem;color:var(--text-light);">[Images to be provided by client]</p>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-banner">
+  <div class="container">
+    <h2>Ready to Plan Your Event?</h2>
+    <p>Let us bring our pure veg excellence to your next celebration.</p>
+    <div class="hero-btns">
+      <a href="#" onclick="showPage('contact')" class="btn-primary">Book Now</a>
+      <a href="https://wa.me/919711501663?text=Hi%20Rishabh%20Caterers%2C%20I%20would%20like%20to%20enquire%20about%20catering%20services." class="btn-outline">WhatsApp Us</a>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<!-- PAGE: CONTACT -->
+<div class="page" id="page-contact" style="display:none">
+
+<!-- Contact Hero -->
+<section class="contact-hero">
+  <div class="container">
+    <span class="hero-badge">Get in Touch</span>
+    <h1>Let's Plan Your Next Event</h1>
+    <p>Reach out to us today to discuss your customized catering requirements. We'd love to hear about your event.</p>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact-section">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Contact Information</h3>
+        <div class="contact-item">
+          <div class="contact-item-icon">&#9742;</div>
+          <div>
+            <h4>Phone</h4>
+            <a href="tel:9711501663">+91 97115 01663</a><br>
+            <a href="tel:9212432816">+91 92124 32816</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">&#9993;</div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:rishabhcaterrers.official@gmail.com">rishabhcaterrers.official@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">&#128205;</div>
+          <div>
+            <h4>Address</h4>
+            <p>165 Kanhaiya Nagar, Delhi-110035</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">&#127760;</div>
+          <div>
+            <h4>Service Area</h4>
+            <p>Delhi, Delhi NCR, Gurugram, Noida & nearby areas</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">&#128337;</div>
+          <div>
+            <h4>Order Notice</h4>
+            <p>Orders must be placed 24 hours in advance. 24-hour delivery available.</p>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="https://www.instagram.com/rishabhcaterrers.official" target="_blank" class="social-link" title="Instagram">IG</a>
+          <a href="https://linkedin.com/company/rishabh-caterers" target="_blank" class="social-link" title="LinkedIn">IN</a>
+          <a href="https://wa.me/919711501663" target="_blank" class="social-link" title="WhatsApp">WA</a>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <h3>Enquiry Form</h3>
+        <form id="enquiryForm" onsubmit="handleFormSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" required placeholder="Your name">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" required placeholder="+91 XXXXX XXXXX">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com">
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="eventType">Event Type *</label>
+              <select id="eventType" name="eventType" required>
+                <option value="">Select event type</option>
+                <option>Wedding / Reception</option>
+                <option>Corporate Event</option>
+                <option>Birthday / Party</option>
+                <option>Religious Event / Pooja</option>
+                <option>College Fest / Social Event</option>
+                <option>Political Event</option>
+                <option>Daily Corporate Meals</option>
+                <option>Packed Thalis / Bulk Order</option>
+                <option>Snack Boxes</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="eventDate">Event Date</label>
+              <input type="date" id="eventDate" name="eventDate">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="guests">Number of Guests</label>
+              <input type="number" id="guests" name="guests" placeholder="Approx. guest count" min="1">
+            </div>
+            <div class="form-group">
+              <label for="cuisine">Preferred Cuisine / Menu</label>
+              <select id="cuisine" name="cuisine">
+                <option value="">Select preference</option>
+                <option>North Indian</option>
+                <option>South Indian</option>
+                <option>Chinese</option>
+                <option>Mixed (All Categories)</option>
+                <option>Snacks Only</option>
+                <option>Sweets Only</option>
+                <option>Need Help Deciding</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="location">Event Location</label>
+            <input type="text" id="location" name="location" placeholder="Venue / Area">
+          </div>
+          <div class="form-group">
+            <label for="message">Message / Special Requirements</label>
+            <textarea id="message" name="message" placeholder="Tell us about your event, dietary preferences, or any special requirements..."></textarea>
+          </div>
+          <button type="submit" class="form-submit">Submit Enquiry</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Map -->
+<section class="map-section">
+  <div class="map-placeholder">
+    <div style="text-align:center">
+      <p style="font-size:1.5rem;margin-bottom:8px;">&#128205;</p>
+      <p><strong>165 Kanhaiya Nagar, Delhi-110035</strong></p>
+      <p style="font-size:0.82rem;margin-top:4px;">[Google Maps embed to be added by developer]</p>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Rishabh Caterers</h4>
+        <p>100% Pure Vegetarian Catering Excellence. Professional, Punctual, Premium. Serving Delhi & NCR with customizable menus for every occasion.</p>
+        <p style="margin-top:12px;">165 Kanhaiya Nagar, Delhi-110035</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#" onclick="showPage('home')">Home</a></li>
+          <li><a href="#" onclick="showPage('services')">Services & Menu</a></li>
+          <li><a href="#" onclick="showPage('about')">About & Gallery</a></li>
+          <li><a href="#" onclick="showPage('contact')">Get Quote</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="#" onclick="showPage('services')">Wedding Catering</a></li>
+          <li><a href="#" onclick="showPage('services')">Corporate Catering</a></li>
+          <li><a href="#" onclick="showPage('services')">Packed Thalis</a></li>
+          <li><a href="#" onclick="showPage('services')">Snack Boxes</a></li>
+          <li><a href="#" onclick="showPage('services')">Event Catering</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="tel:9711501663">+91 97115 01663</a></li>
+          <li><a href="tel:9212432816">+91 92124 32816</a></li>
+          <li><a href="mailto:rishabhcaterrers.official@gmail.com">Email Us</a></li>
+          <li><a href="https://www.instagram.com/rishabhcaterrers.official" target="_blank">Instagram</a></li>
+          <li><a href="https://linkedin.com/company/rishabh-caterers" target="_blank">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Rishabh Caterers. All rights reserved. | 100% Pure Vegetarian Catering | Delhi & NCR</p>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE BAR -->
+<div class="mobile-bar" id="mobileBar">
+  <a href="tel:9711501663" class="mobile-bar-btn call"><span class="bar-icon">&#9742;</span> Call Now</a>
+  <a href="https://wa.me/919711501663?text=Hi%20Rishabh%20Caterers%2C%20I%20would%20like%20to%20enquire%20about%20catering%20services." class="mobile-bar-btn whatsapp"><span class="bar-icon">&#9993;</span> WhatsApp</a>
+  <a href="#" onclick="showPage('contact')" class="mobile-bar-btn quote"><span class="bar-icon">&#10094;</span> Get Quote</a>
+</div>
+
+<script>
+// Page navigation
+function showPage(page) {
+  document.querySelectorAll('.page').forEach(p => p.style.display = 'none');
+  const target = document.getElementById('page-' + page);
+  if (target) { target.style.display = 'block'; target.style.animation = 'none'; target.offsetHeight; target.style.animation = ''; }
+  document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+  document.querySelector('.nav-link[data-page="'+page+'"]')?.classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  document.getElementById('navLinks').classList.remove('open');
+}
+
+// Hamburger menu
+document.getElementById('hamburger').addEventListener('click', function() {
+  document.getElementById('navLinks').classList.toggle('open');
+});
+
+// Navbar scroll effect
+window.addEventListener('scroll', function() {
+  const navbar = document.getElementById('navbar');
+  if (window.scrollY > 50) { navbar.style.boxShadow = '0 2px 20px rgba(0,0,0,0.08)'; }
+  else { navbar.style.boxShadow = 'none'; }
+});
+
+// Form handler
+function handleFormSubmit(e) {
+  e.preventDefault();
+  const form = e.target;
+  const data = new FormData(form);
+  let msg = 'Hi Rishabh Caterers, I would like to enquire about catering services.%0A%0A';
+  msg += 'Name: ' + (data.get('name')||'N/A') + '%0A';
+  msg += 'Phone: ' + (data.get('phone')||'N/A') + '%0A';
+  msg += 'Email: ' + (data.get('email')||'N/A') + '%0A';
+  msg += 'Event Type: ' + (data.get('eventType')||'N/A') + '%0A';
+  msg += 'Event Date: ' + (data.get('eventDate')||'N/A') + '%0A';
+  msg += 'Guests: ' + (data.get('guests')||'N/A') + '%0A';
+  msg += 'Cuisine: ' + (data.get('cuisine')||'N/A') + '%0A';
+  msg += 'Location: ' + (data.get('location')||'N/A') + '%0A';
+  msg += 'Message: ' + (data.get('message')||'N/A');
+  window.open('https://wa.me/919711501663?text=' + msg, '_blank');
+  alert('Thank you! Your enquiry is being sent via WhatsApp. Our team will contact you shortly.');
+  form.reset();
+}
+</script>
+</body>
+</html>

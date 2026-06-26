@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rishabh Caterers — Website Concepts</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:#0a0a0a;color:#f5f5f5;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 24px}
+h1{font-size:2rem;font-weight:700;margin-bottom:8px;text-align:center}
+.sub{color:#999;font-size:0.95rem;margin-bottom:48px;text-align:center;max-width:500px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;max-width:1000px;width:100%}
+.card{background:#1a1a1a;border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:36px 28px;transition:all .3s ease;cursor:pointer;text-decoration:none;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.4)}
+.card:nth-child(1):hover{border-color:#C9A84C}
+.card:nth-child(2):hover{border-color:#E8751A}
+.card:nth-child(3):hover{border-color:#FF6B35}
+.card-badge{display:inline-block;padding:4px 12px;border-radius:16px;font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:16px}
+.card:nth-child(1) .card-badge{background:rgba(201,168,76,.1);color:#C9A84C}
+.card:nth-child(2) .card-badge{background:rgba(232,117,26,.1);color:#E8751A}
+.card:nth-child(3) .card-badge{background:rgba(255,107,53,.1);color:#FF6B35}
+.card h2{font-size:1.3rem;font-weight:700;margin-bottom:8px;color:#fff}
+.card p{font-size:0.85rem;color:#999;line-height:1.7;margin-bottom:20px}
+.card-features{display:flex;flex-wrap:wrap;gap:6px}
+.card-feature{background:rgba(255,255,255,.04);padding:4px 10px;border-radius:12px;font-size:0.7rem;color:#666}
+.card-arrow{margin-top:20px;font-size:0.8rem;font-weight:600;display:flex;align-items:center;gap:6px}
+.card:nth-child(1) .card-arrow{color:#C9A84C}
+.card:nth-child(2) .card-arrow{color:#E8751A}
+.card:nth-child(3) .card-arrow{color:#FF6B35}
+.footer-note{margin-top:48px;font-size:0.78rem;color:#444;text-align:center}
+</style>
+</head>
+<body>
+<h1>Rishabh Caterers</h1>
+<p class="sub">3 website design concepts for your catering business. Click any concept to view the full website.</p>
+<div class="cards">
+  <a href="concept1-premium-wedding.html" class="card">
+    <span class="card-badge">Concept 1</span>
+    <h2>Premium Wedding Catering</h2>
+    <p>Elegant, luxurious design focused on weddings and special events. Cream, maroon, gold palette with serif typography.</p>
+    <div class="card-features"><span class="card-feature">Cream & Maroon</span><span class="card-feature">Playfair Display</span><span class="card-feature">Wedding Focus</span><span class="card-feature">4 Pages</span></div>
+    <div class="card-arrow">View Concept &rarr;</div>
+  </a>
+  <a href="concept2-traditional-indian.html" class="card">
+    <span class="card-badge">Concept 2</span>
+    <h2>Traditional Indian / Pure Veg</h2>
+    <p>Warm, culturally rich design for family events, poojas, and festivals. Saffron and deep red with Indian design elements.</p>
+    <div class="card-features"><span class="card-feature">Saffron & Red</span><span class="card-feature">Rozha One</span><span class="card-feature">Cultural Focus</span><span class="card-feature">4 Pages</span></div>
+    <div class="card-arrow">View Concept &rarr;</div>
+  </a>
+  <a href="concept3-modern-food.html" class="card">
+    <span class="card-badge">Concept 3</span>
+    <h2>Modern Food-First Catering</h2>
+    <p>Contemporary, dark-themed design with vibrant accents. Restaurant-style, visually rich, clean typography.</p>
+    <div class="card-features"><span class="card-feature">Dark & Orange</span><span class="card-feature">Space Grotesk</span><span class="card-feature">Food-First</span><span class="card-feature">4 Pages</span></div>
+    <div class="card-arrow">View Concept &rarr;</div>
+  </a>
+</div>
+<p class="footer-note">All concepts are fully responsive with mobile navigation, sticky bottom actions, enquiry forms, and WhatsApp integration.</p>
+</body>
+</html>
